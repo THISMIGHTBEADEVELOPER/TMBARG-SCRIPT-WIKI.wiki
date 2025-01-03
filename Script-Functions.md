@@ -28,9 +28,9 @@ Returns asset to be used in a property such as `Texture` of `Stream`.
 - name: Name of File (Include Extension)
 - local: Pulls from Song Directory if local, otherwise pulls from data folder.
 ### gGet(prop: String)
-Shorthand for `return game.get(prop)`
+Shorthand for `return game.get(prop)`. Refer to Game Variables.
 ### gSet(prop: String, val: Value)
-Shorthand for `game.set(prop, val)`
+Shorthand for `game.set(prop, val)`. Refer to Game Variables.
 #### Supports:
 - Textures: png, jpg
 - Fonts: ttf, otf
