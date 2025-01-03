@@ -14,9 +14,9 @@ Called when `cur_beat` increases.
 ### on_intro_hit(intro: Int)
 Called when the intro ticks.
 - intro: 0-4 (3 -> Go)
-### on_song_start():
+### on_song_start()
 Called when the song starts.
-### on_song_end():
+### on_song_end()
 Called when the song ends.
 
 # Gameplay
